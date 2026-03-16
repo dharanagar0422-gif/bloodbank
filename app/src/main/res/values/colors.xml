@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ultra-Professional Healthcare/Tech Theme -->
+    <color name="theme_primary">#0A3D62</color>
+    <color name="theme_secondary">#38ADA9</color>
+    <color name="theme_background">#F5F7FA</color>
+    <color name="theme_surface">#FFFFFF</color>
+    <color name="theme_text_dark">#2C3E50</color>
+    
+    <color name="theme_accent">#00BFA5</color>
+    
+    <!-- New Professional Colors -->
+    <color name="medical_blue">#2980B9</color>
+    <color name="medical_teal">#16A085</color>
+    <color name="medical_red">#C0392B</color>
+    <color name="medical_gray">#7F8C8D</color>
+    <color name="medical_dark">#212F3D</color>
+    
+    <color name="icon_search">#1976D2</color>
+    <color name="icon_requests">#F57C00</color>
+    <color name="icon_history">#00796B</color>
+    <color name="icon_profile">#512DA8</color>
+    <color name="icon_emergency">#D32F2F</color>
+    
+    <color name="text_premium_dark">#263238</color>
+    <color name="bg_premium_light">#F5F7FA</color>
+    
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Compatibility/Legacy mappings -->
+    <color name="colorPrimary">#0A3D62</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorBackground">#F5F7FA</color>
+    <color name="textColorPrimary">#263238</color>
+    <color name="textColorSecondary">#757575</color>
+    <color name="background_light_gray">#F5F7FA</color>
+    <color name="text_primary_dark">#263238</color>
+    <color name="text_secondary_gray">#757575</color>
+    <color name="blood_red_primary">#D32F2F</color>
+</resources>
